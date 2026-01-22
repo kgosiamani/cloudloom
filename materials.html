@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>The Materials Guide | Cloud-Loom Bedding Co. South Africa</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Manrope:wght@200..800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#30e86e",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#112116",
+                        "clay": "#a69080",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-[#111813] dark:text-white transition-colors duration-300 antialiased">
+    <header
+        class="fixed top-0 left-0 right-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-clay/10">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-20 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2">
+                <div class="text-primary">
+                    <span class="material-symbols-outlined text-3xl">filter_drama</span>
+                </div>
+                <h1 class="text-xl font-bold tracking-tight serif-text">Cloud-Loom</h1>
+            </a>
+            <nav class="hidden md:flex items-center gap-12">
+                <a class="text-sm font-medium hover:text-primary transition-colors uppercase tracking-widest"
+                    href="shop.html">Shop</a>
+                <a class="text-sm font-bold text-primary transition-colors uppercase tracking-widest border-b-2 border-primary"
+                    href="materials.html">Our Materials</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors uppercase tracking-widest"
+                    href="journal.html">Journal</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors uppercase tracking-widest"
+                    href="bundle.html">Bundle Builder</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <button id="theme-toggle" class="p-2 hover:bg-clay/10 rounded-full transition-colors">
+                    <span class="material-symbols-outlined dark:hidden">dark_mode</span>
+                    <span class="material-symbols-outlined hidden dark:block">light_mode</span>
+                </button>
+                <button class="p-2 hover:bg-clay/10 rounded-full transition-colors relative">
+                    <span class="material-symbols-outlined">shopping_bag</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-20">
+        <!-- Hero Section -->
+        <section class="relative h-[60vh] w-full flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <div class="absolute inset-0 bg-black/40 z-10"></div>
+                <div class="w-full h-full bg-cover bg-center"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB2ypGpB7BjIKHYT6oKaZr8kxV29ciT8JvvhfIEGdCGmTcLeqscnP0ri8GfLoMuWQTIP7I_ZP64FAUHsqRp1u9Ym3dhT0lNhnna9RFDIWw4B7abTMSBcKrT3-MLpN9FfD1s8mU-lj9jezzRGHb7TJM5kVVzR69BF1X-jP0RmLqUZER_O1jQhOYdPQT_O9nwFuumVN7F__oHRfzUXP2SBrcJbBXilw4C6_NWV7iEUqr5wO7uEGLXQjH9fS3RTF3MKXuRve0bfp8h-j0");'>
+                </div>
+            </div>
+            <div class="relative z-20 text-center px-4 max-w-4xl">
+                <span class="text-primary font-bold tracking-[0.3em] uppercase text-xs mb-4 block">Conscious Luxury
+                    South Africa</span>
+                <h1 class="text-white text-5xl md:text-7xl font-light serif-text mb-6 leading-tight">
+                    The Fabric of Dreams
+                </h1>
+                <p class="text-white/90 text-lg md:text-xl font-light max-w-2xl mx-auto tracking-wide">
+                    A conscious guide to the world's finest sustainable materials, curated for restorative rest.
+                </p>
+            </div>
+        </section>
+
+        <!-- Material Nav -->
+        <div
+            class="flex gap-4 md:gap-8 p-6 sticky top-20 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md z-40 w-full justify-center border-b border-clay/10">
+            <a class="text-sm font-bold text-primary px-4 py-2 bg-primary/10 rounded-full" href="#linen">French
+                Linen</a>
+            <a class="text-sm font-medium text-gray-500 dark:text-white/60 hover:text-primary transition-colors px-4 py-2"
+                href="#cotton">Organic Cotton</a>
+            <a class="text-sm font-medium text-gray-500 dark:text-white/60 hover:text-primary transition-colors px-4 py-2"
+                href="#lyocell">Eucalyptus Lyocell</a>
+        </div>
+
+        <div class="max-w-[1200px] mx-auto">
+            <!-- French Linen -->
+            <section class="py-24 px-6 lg:px-20" id="linen">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div class="space-y-8">
+                        <div>
+                            <h2 class="text-primary text-xs font-bold uppercase tracking-[0.3em] mb-4">01. Material
+                                Guide</h2>
+                            <h3 class="text-4xl md:text-5xl serif-text leading-tight mb-6">French Linen: Heritage &
+                                Longevity</h3>
+                            <p class="text-lg text-gray-600 dark:text-gray-400 leading-relaxed font-light">
+                                Sourced from the fields of Normandy, our linen is stone-washed for immediate softness.
+                                It is the gold standard for South African summers, offering unparalleled breathability.
+                            </p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="p-6 bg-white dark:bg-white/5 rounded-2xl border border-clay/10 shadow-sm">
+                                <p class="text-gray-500 text-xs font-bold uppercase tracking-widest mb-4">Breathability
+                                </p>
+                                <p class="text-3xl font-bold mb-2">10/10</p>
+                                <div class="w-full bg-gray-100 dark:bg-white/10 h-1.5 rounded-full overflow-hidden">
+                                    <div class="bg-primary h-full w-full"></div>
+                                </div>
+                            </div>
+                            <div class="p-6 bg-white dark:bg-white/5 rounded-2xl border border-clay/10 shadow-sm">
+                                <p class="text-gray-500 text-xs font-bold uppercase tracking-widest mb-4">Warmth</p>
+                                <p class="text-3xl font-bold mb-2">4/10</p>
+                                <div class="w-full bg-gray-100 dark:bg-white/10 h-1.5 rounded-full overflow-hidden">
+                                    <div class="bg-primary h-full w-[40%]"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <ul class="space-y-4 pt-4">
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary">check_circle</span>
+                                <span class="font-light">Naturally antibacterial and hypoallergenic</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary">check_circle</span>
+                                <span class="font-light">Ideal thermoregulation for local climates</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary">check_circle</span>
+                                <span class="font-light">Requires 20x less water than cotton</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="aspect-[4/5] bg-cover bg-center rounded-2xl"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBkqqISVjYlu_9WJRXcXZMnBWABXkRaH9w6Qwy1jqD8Jh7ImlnK0NjfHEmca_IcNCB0dETiaH_E03s7-Fzh9_A9V7HQmPIg3YqFk-IwcoPtsQwttuInSeour19tVygV_kOG9HD9bxdOlo6kn1-jkUTj88e7ddzzTK89_ZCm2r6gghjYSu-j0jGxLltuS4Nq8XDcpFXQcO_-qD70LWiVRR0IVZtDbpwtEBv3CVnNSAK5zSNsXQRMEFk95dOSckgNLob1cjEhnTWrr4M");'>
+                        </div>
+                        <div class="aspect-[4/5] bg-cover bg-center rounded-2xl mt-12"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDJVuXwI6BsVfQwdNzJYCUtHBZp1fVZemn3kBS7MGl7bcJfGC4V6SiLqJE93HRryhPF2Qxr8nhud4H821NyY7WnuEodJTS8mhd7JA_XITbvWrgFSOWUnmHLQ2iNVum5OOeNrSftabqISsc2b6gC42N_y5BTEX0Vnv6hRT6ueAqgXuyNC_HTyi4cfK4JGYgpcmB3EFxfnXBwZwFiFRkIIv0Oa-HASlj_e_BiVXqG8IQS0nIrvybCbO15nrxzozp2SMDILIAo7btd9qM");'>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <hr class="border-clay/10" />
+
+            <!-- Organic Cotton -->
+            <section class="py-24 px-6 lg:px-20" id="cotton">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div class="relative order-2 lg:order-1">
+                        <div class="aspect-video bg-cover bg-center rounded-3xl"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDUmU-q-E8_6AXmHc-GQCSH1ae8chqfnLt6yfC_1NOSmKe0gu3JDf3AjoUV77wdpiWxnUXb0O9hbzy89FIpqk981XrKFXfe_9kz01KmPNmcfBOBQiME1gXVUI4PBNA2U40Dsj228eh6gbH22RlkUtI0Cl0dtvsquyqxv2NWAriljHndWtp3oB8bwyYPIUNoj_CVmQZrPxXj6KSvEX7HrfuqOPgw1KoRgJ9pBcO-w5FB5CjAY132I81qQBLQKfFGwYfoO3USzNNSpHc");'>
+                        </div>
+                    </div>
+                    <div class="space-y-8 order-1 lg:order-2">
+                        <div>
+                            <h2 class="text-primary text-xs font-bold uppercase tracking-[0.3em] mb-4">02. Material
+                                Guide</h2>
+                            <h3 class="text-4xl md:text-5xl serif-text leading-tight mb-6">Organic Cotton: Purity &
+                                Softness</h3>
+                            <p class="text-lg text-gray-600 dark:text-gray-400 leading-relaxed font-light">
+                                GOTS-certified organic cotton sateen. A classic buttery-smooth feel with a subtle sheen.
+                                Perfect for year-round comfort in temperate South African homes.
+                            </p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="p-6 bg-white dark:bg-white/5 rounded-2xl border border-clay/10 shadow-sm">
+                                <p class="text-gray-500 text-xs font-bold uppercase tracking-widest mb-4">Breathability
+                                </p>
+                                <p class="text-3xl font-bold mb-2">7/10</p>
+                                <div class="w-full bg-gray-100 dark:bg-white/10 h-1.5 rounded-full overflow-hidden">
+                                    <div class="bg-primary h-full w-[70%]"></div>
+                                </div>
+                            </div>
+                            <div class="p-6 bg-white dark:bg-white/5 rounded-2xl border border-clay/10 shadow-sm">
+                                <p class="text-gray-500 text-xs font-bold uppercase tracking-widest mb-4">Warmth</p>
+                                <p class="text-3xl font-bold mb-2">7/10</p>
+                                <div class="w-full bg-gray-100 dark:bg-white/10 h-1.5 rounded-full overflow-hidden">
+                                    <div class="bg-primary h-full w-[70%]"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <ul class="space-y-4 pt-4">
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary">eco</span>
+                                <span class="font-light">GOTS certified organic fibers</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary">eco</span>
+                                <span class="font-light">Zero harmful chemicals or pesticides</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Comparison Table -->
+            <section class="py-24 px-6 lg:px-20 bg-primary/5 rounded-[3rem] mb-24">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl serif-text mb-4">Comparison at a Glance</h2>
+                    <p class="text-gray-500 font-light">Find the perfect match for your sleep style.</p>
+                </div>
+                <div
+                    class="overflow-x-auto rounded-3xl border border-clay/10 bg-white dark:bg-background-dark shadow-xl">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="border-b border-clay/10">
+                                <th class="p-8 text-xs font-bold uppercase tracking-widest text-clay">Feature</th>
+                                <th class="p-8 text-xs font-bold uppercase tracking-widest text-primary">French Linen
+                                </th>
+                                <th class="p-8 text-xs font-bold uppercase tracking-widest">Organic Cotton</th>
+                                <th class="p-8 text-xs font-bold uppercase tracking-widest">Eucalyptus</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-clay/10">
+                            <tr>
+                                <td class="p-8 font-bold text-sm">Best For</td>
+                                <td class="p-8 text-sm">Hot Sleepers</td>
+                                <td class="p-8 text-sm">All Seasons</td>
+                                <td class="p-8 text-sm">Sensitive Skin</td>
+                            </tr>
+                            <tr>
+                                <td class="p-8 font-bold text-sm">Texture</td>
+                                <td class="p-8 text-sm">Textured, relaxed</td>
+                                <td class="p-8 text-sm">Buttery, smooth</td>
+                                <td class="p-8 text-sm">Silky, cool</td>
+                            </tr>
+                            <tr>
+                                <td class="p-8 font-bold text-sm">Eco Impact</td>
+                                <td class="p-8 text-sm font-medium text-primary">Minimal Water</td>
+                                <td class="p-8 text-sm">GOTS Certified</td>
+                                <td class="p-8 text-sm">Closed Loop</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- CTA -->
+            <section class="pb-24 px-6">
+                <div
+                    class="relative overflow-hidden rounded-[2rem] bg-background-dark text-white p-12 md:p-20 flex flex-col md:flex-row items-center gap-12">
+                    <div class="flex-1 z-10">
+                        <h2 class="text-4xl md:text-5xl serif-text mb-6 leading-tight">Experience the <br />touch at
+                            home.</h2>
+                        <p class="text-white/70 text-lg mb-10 max-w-lg font-light">
+                            Ensure the perfect choice for your space. Order our tactile swatch kit for R50. Redeemable
+                            as credit against your first order.
+                        </p>
+                        <button
+                            class="bg-primary text-[#112116] px-10 py-5 rounded-xl font-bold uppercase tracking-widest text-sm hover:scale-105 transition-transform shadow-lg shadow-primary/20">
+                            Order Fabric Swatches
+                        </button>
+                    </div>
+                    <div class="flex-1 relative">
+                        <div
+                            class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-8 relative z-10 shadow-2xl overflow-hidden group">
+                            <div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent"></div>
+                            <div class="grid grid-cols-3 gap-3 mb-6 relative">
+                                <div class="aspect-square bg-[#7d8c7d] rounded-lg shadow-inner"></div>
+                                <div class="aspect-square bg-[#f5f5f5] rounded-lg shadow-inner"></div>
+                                <div class="aspect-square bg-[#d2b48c] rounded-lg shadow-inner"></div>
+                            </div>
+                            <div class="flex items-center justify-between relative">
+                                <span class="text-sm font-bold uppercase tracking-widest">Cloud-Loom Swatch Kit</span>
+                                <span class="text-primary font-bold text-lg">R50.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="bg-oatmeal dark:bg-background-dark/80 py-16 px-6 lg:px-20 border-t border-clay/10">
+        <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 text-center md:text-left">
+            <div class="col-span-1 md:col-span-2 space-y-6">
+                <div class="flex items-center justify-center md:justify-start gap-2">
+                    <span class="material-symbols-outlined text-2xl text-primary">filter_drama</span>
+                    <h2 class="text-xl font-bold tracking-tight serif-text">Cloud-Loom</h2>
+                </div>
+                <p class="text-sm text-gray-500 max-w-sm mx-auto md:mx-0">Consciously crafted luxury bedding for a
+                    better night's sleep and a healthier South Africa.</p>
+            </div>
+            <div>
+                <h5 class="font-bold text-xs uppercase tracking-widest mb-6 text-clay">Explore</h5>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li><a class="hover:text-primary transition-colors" href="index.html">Home</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="materials.html">Materials</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="bundle.html">Bundles</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold text-xs uppercase tracking-widest mb-6 text-clay">Legals</h5>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li><a class="hover:text-primary transition-colors" href="#">Privacy</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Terms</a></li>
+                </ul>
+            </div>
+            <div
+                class="col-span-1 md:col-span-4 border-t border-clay/10 mt-8 pt-8 flex flex-col md:flex-row items-center justify-between gap-6">
+                <p class="text-[10px] uppercase tracking-widest font-bold text-gray-400">© 2024 Cloud-Loom Bedding Co.
+                    South Africa</p>
+                <div class="flex items-center gap-2 opacity-80 hover:opacity-100 transition-opacity">
+                    <span class="text-[10px] uppercase tracking-widest font-bold text-gray-400">Developed by Oratile
+                        Tladi at Sunface Studios</span>
+                    <img src="assets/branding/logo.png" alt="Sunface Studios"
+                        class="h-6 w-auto grayscale brightness-150">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

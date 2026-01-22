@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Cloud-Loom | The Digital Sanctuary</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Manrope:wght@200..800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css">
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#30e86e",
+            "background-light": "#fdfcfb",
+            "background-dark": "#112116",
+            "oatmeal": "#f5f5f0",
+            "clay": "#a69080",
+            "soft-clay": "#d7ccc8"
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"],
+            "serif": ["Playfair Display", "serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+</head>
+
+<body
+  class="bg-background-light dark:bg-background-dark text-[#111813] dark:text-white transition-colors duration-300 antialiased">
+  <!-- Navigation -->
+  <header
+    class="fixed top-0 left-0 right-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-clay/10">
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-20 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2">
+        <div class="text-primary">
+          <span class="material-symbols-outlined text-3xl">filter_drama</span>
+        </div>
+        <h1 class="text-xl font-bold tracking-tight serif-text">Cloud-Loom</h1>
+      </a>
+      <nav class="hidden md:flex items-center gap-12">
+        <a class="text-sm font-medium hover:text-primary transition-colors uppercase tracking-widest"
+          href="shop.html">Shop</a>
+        <a class="text-sm font-medium hover:text-primary transition-colors uppercase tracking-widest"
+          href="materials.html">Our Materials</a>
+        <a class="text-sm font-medium hover:text-primary transition-colors uppercase tracking-widest"
+          href="journal.html">Journal</a>
+        <a class="text-sm font-medium hover:text-primary transition-colors uppercase tracking-widest"
+          href="bundle.html">Bundle Builder</a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <button id="theme-toggle" class="p-2 hover:bg-clay/10 rounded-full transition-colors">
+          <span class="material-symbols-outlined dark:hidden">dark_mode</span>
+          <span class="material-symbols-outlined hidden dark:block">light_mode</span>
+        </button>
+        <button class="p-2 hover:bg-clay/10 rounded-full transition-colors relative">
+          <span class="material-symbols-outlined">shopping_bag</span>
+          <span class="absolute top-1 right-1 w-2 h-2 bg-primary rounded-full"></span>
+        </button>
+        <div
+          class="size-10 rounded-full bg-clay/20 flex items-center justify-center overflow-hidden border border-clay/10">
+          <img alt="User profile" class="w-full h-full object-cover"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuABY0JElLapERRDl6EsA5mBMhesyS-QVp0ScQHC3PsixdmGvciPyhv1TO9CHf-yGlfmfi5UXknaWuUXTUap47t9iB6v2mjc8D5jTl04BRvIShh0b1kLq2ABdutdhCw0rcY-4B68cCmYt2bnj7a6IE0WTsL_NWfRzYCPeP8-YoPCIkU_ey9iCcORd6h8-NKuJW2Ys8M3raXdgPXA2Kc5SFmh7eZ2LJtZfgevlPD1iK6WGmOrOM5JEp6ZMLmPKBHnS8BWW1uZhb0yfCc" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Cinematic Hero Section -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <div class="absolute inset-0 bg-black/20 z-10 transition-opacity hover:opacity-30"></div>
+        <div class="w-full h-full bg-cover bg-center scale-105 animate-slow-zoom"
+          style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC36ozvO-sC0utmXFxOt6Fw9n-541WKQ-TbQjtgLBGVDfAZ2WscDhokucOVnt-3HGMxAfdpwNrmys-wlOaYnpRrcqyYJeaSRzB9FmGHt0HFRanEdo7zUIcouiGf4X3g528VHqLttoLQTSp5yoexopIj-hyeS2V54ylAuNvlzbXveDaMgK85Cdlfo6zeJhnZ9OapUqA-oxzaTvm2nZwm4h19doHaOPM91d69p_oHGqwqkhnFl6Q-1fsvzGHKO2brlW35RQGTXG44bxk');">
+        </div>
+      </div>
+      <div class="relative z-20 text-center px-4 max-w-4xl">
+        <h2 class="text-white text-5xl md:text-7xl font-light serif-text mb-6 leading-tight">
+          Sleep in a State <br /><span class="italic">of Grace</span>
+        </h2>
+        <p class="text-white/90 text-lg md:text-xl font-light mb-10 max-w-2xl mx-auto tracking-wide">
+          Experience the intersection of luxury and sustainability with our signature handcrafted linens.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="shop.html"
+            class="bg-primary text-[#112116] px-8 py-4 rounded-lg font-bold uppercase tracking-widest text-sm hover:shadow-lg hover:shadow-primary/20 transition-all text-center min-w-[240px]">
+            Discover the Collection
+          </a>
+          <a href="materials.html"
+            class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-8 py-4 rounded-lg font-bold uppercase tracking-widest text-sm hover:bg-white/20 transition-all text-center min-w-[240px]">
+            Our Materials
+          </a>
+        </div>
+      </div>
+      <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 text-white animate-bounce">
+        <span class="material-symbols-outlined">keyboard_double_arrow_down</span>
+      </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="py-24 px-6 lg:px-20 bg-oatmeal dark:bg-background-dark/50">
+      <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="space-y-8">
+          <div class="inline-flex items-center gap-2 text-primary uppercase tracking-[0.3em] text-xs font-bold">
+            <span class="h-px w-8 bg-primary"></span>
+            Our Ethos
+          </div>
+          <h3 class="text-4xl md:text-5xl serif-text leading-tight">
+            The Cloud-Loom <br />Philosophy
+          </h3>
+          <p class="text-lg text-gray-600 dark:text-gray-400 leading-relaxed font-light">
+            Where premium comfort meets ethical craftsmanship. We weave serenity into every fiber, creating a sanctuary
+            for your rest. Every piece is a testament to our commitment to the earth and your well-being.
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
+            <div
+              class="flex flex-col gap-3 p-6 bg-white dark:bg-background-dark rounded-xl border border-clay/10 shadow-sm hover:border-primary transition-colors transition-transform hover:-translate-y-1">
+              <span class="material-symbols-outlined text-primary text-3xl">eco</span>
+              <h4 class="font-bold text-sm uppercase tracking-wider">Sustainable</h4>
+              <p class="text-xs text-gray-500">Certified organic materials.</p>
+            </div>
+            <div
+              class="flex flex-col gap-3 p-6 bg-white dark:bg-background-dark rounded-xl border border-clay/10 shadow-sm hover:border-primary transition-colors transition-transform hover:-translate-y-1">
+              <span class="material-symbols-outlined text-primary text-3xl">front_hand</span>
+              <h4 class="font-bold text-sm uppercase tracking-wider">Artisan</h4>
+              <p class="text-xs text-gray-500">Hand-finished details.</p>
+            </div>
+            <div
+              class="flex flex-col gap-3 p-6 bg-white dark:bg-background-dark rounded-xl border border-clay/10 shadow-sm hover:border-primary transition-colors transition-transform hover:-translate-y-1">
+              <span class="material-symbols-outlined text-primary text-3xl">auto_awesome</span>
+              <h4 class="font-bold text-sm uppercase tracking-wider">Timeless</h4>
+              <p class="text-xs text-gray-500">Aesthetic that lasts.</p>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl">
+            <img alt="Luxury bedding close up"
+              class="w-full h-full object-cover transition-transform duration-1000 hover:scale-110"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuALsJOGEkWrWnJvpByr16SwNN_Ie4wBqAFWzU00dP5xC6oOUNJhHFryWmC5biVjp1BNeMDJ8cEVZ0SDnFN_4aIMXNwrVJfLP7xX4K5QozVBVVSEzZ8DgyTLwKWnFlDqQJ9rlSs272d6EckzdKd_lSTpYkV8_GCT_3XMxFqXrk99XPxEOeZCiKfQ2p6cMtQPwrBbATOdYD27jCqHjiGlm6BdeWrsfFDoIfpkNIBPnLRsqRFsbF3YgL7QfFrGs-WdJ2PRJOCgETFF2ns" />
+          </div>
+          <div class="absolute -bottom-6 -left-6 p-8 bg-soft-clay rounded-xl hidden md:block max-w-[240px] shadow-xl">
+            <p class="serif-text italic text-clay-900 text-lg">"The softest touch I've ever felt in my home."</p>
+            <p class="mt-4 text-[10px] uppercase tracking-widest font-bold">— Architectural Digest</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Collections Carousel -->
+    <section class="py-24 px-6 lg:px-20 overflow-hidden">
+      <div class="max-w-[1200px] mx-auto mb-12 flex items-end justify-between">
+        <div>
+          <h3 class="text-3xl md:text-4xl serif-text">Signature Collections</h3>
+          <p class="text-gray-500 mt-2 font-light">Curated textures for every sleeper.</p>
+        </div>
+        <div class="flex gap-2">
+          <button
+            class="p-3 border border-clay/20 rounded-full hover:bg-primary/10 hover:border-primary transition-all group">
+            <span class="material-symbols-outlined group-hover:-translate-x-1 transition-transform">chevron_left</span>
+          </button>
+          <button
+            class="p-3 border border-clay/20 rounded-full hover:bg-primary/10 hover:border-primary transition-all group">
+            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">chevron_right</span>
+          </button>
+        </div>
+      </div>
+      <div class="flex gap-8 overflow-x-auto pb-12 snap-x no-scrollbar">
+        <!-- Collection 1 -->
+        <div class="min-w-[320px] md:min-w-[400px] snap-center group">
+          <a href="product.html" class="block">
+            <div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-oatmeal mb-6">
+              <img alt="Linen Collection"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKYjxGvSB67zHX0aLt2bJmElRWUtuBXNDhdNKTmYkb69Qtv8dFk-_Hm22n8lz9tHovbAaZJKxJMK3aZbM2h8eTiSBU4OxglAqviY7R1Mjh3ZvjMMuzrpUOiFtJ-DfsCZg9n7vxXlAcL7xJWQYC3xqDR2aiJxQUQxzZdSsNSffBDHVGBi7anyXY4wjweoiAYG0qsXrNLP0afgNbUmrrzGB9QSUK9aIM4UNPM25TdqAUL_WUKXDpMmz_pLaUlfhAdrhaivlsswoLPYE" />
+              <div
+                class="absolute bottom-6 left-6 right-6 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all">
+                <span
+                  class="block w-full text-center bg-white py-3 rounded-lg font-bold text-sm uppercase tracking-widest shadow-xl">Quick
+                  View</span>
+              </div>
+            </div>
+            <div class="flex justify-between items-start">
+              <div>
+                <h4 class="text-xl serif-text group-hover:text-primary transition-colors">The Linen Collection</h4>
+                <p class="text-sm text-gray-500 font-light mt-1">Timeless breathability for warm nights.</p>
+              </div>
+              <span class="text-sm font-bold">R4,200+</span>
+            </div>
+          </a>
+        </div>
+        <!-- Collection 2 -->
+        <div class="min-w-[320px] md:min-w-[400px] snap-center group">
+          <a href="product.html" class="block">
+            <div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-oatmeal mb-6">
+              <img alt="Organic Cotton Collection"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv07Ne9atYoGsNMxUDpbK8UHuen45VYOfdQEXJMiYM2KYi7rrxpjmx2qziXpZ_W99txXls4v6rkUc5QHxG6ASVH0w3vmAEoGxReFnkF70PGgarku7CM13ugsrqP_QDzZIw-0--NhjalvMtB1MxlQfGaQFfbcmIWEhHTH6pqUvvffW_taIhKiFyiIjIQ_unTC8x9XJC9EZ6q1tdI4XunLo7kJFf5JwkoENsyrCkEXWgS5lQlcta49SFScqGgddJoTp6KQCgEAQxPb0" />
+              <div
+                class="absolute bottom-6 left-6 right-6 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all">
+                <span
+                  class="block w-full text-center bg-white py-3 rounded-lg font-bold text-sm uppercase tracking-widest shadow-xl">Quick
+                  View</span>
+              </div>
+            </div>
+            <div class="flex justify-between items-start">
+              <div>
+                <h4 class="text-xl serif-text group-hover:text-primary transition-colors">Organic Cotton</h4>
+                <p class="text-sm text-gray-500 font-light mt-1">Cloud-like softness and purity.</p>
+              </div>
+              <span class="text-sm font-bold">R3,800+</span>
+            </div>
+          </a>
+        </div>
+        <!-- Collection 3 -->
+        <div class="min-w-[320px] md:min-w-[400px] snap-center group">
+          <a href="product.html" class="block">
+            <div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-oatmeal mb-6">
+              <img alt="Eucalyptus Silk"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_WOuLCpGxOhMWhqXS3yoeR3YaG8GaktUvG6i17abz9UUyJlwEimNXVmEGdN-kacnq29eqQIDIu5IIPnkiDLP2-4tk-KSNaG0LeQXQxslV4GILrwat7o62Y0gbmXzPoo9obQQ_W5w6QqARPlia8gxvSveufwvE0PR3IIrKJaGyfNnc8orN1bXA0UHOYSmmF6Beu801t5tJEjvYHOE54uF5Zg8AN5v3or4DFkaUYujtpE7-Ba3NLNAlWAKAdHz-kxhQcSSzkmw03kU" />
+              <div
+                class="absolute bottom-6 left-6 right-6 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all">
+                <span
+                  class="block w-full text-center bg-white py-3 rounded-lg font-bold text-sm uppercase tracking-widest shadow-xl">Quick
+                  View</span>
+              </div>
+            </div>
+            <div class="flex justify-between items-start">
+              <div>
+                <h4 class="text-xl serif-text group-hover:text-primary transition-colors">Eucalyptus Silk</h4>
+                <p class="text-sm text-gray-500 font-light mt-1">Cooling innovation and smooth texture.</p>
+              </div>
+              <span class="text-sm font-bold">R4,500+</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boutique CTA Section -->
+    <section class="py-24 px-6 lg:px-20 bg-background-light dark:bg-background-dark">
+      <div
+        class="max-w-[1200px] mx-auto bg-soft-clay/30 dark:bg-white/5 rounded-[2rem] overflow-hidden grid grid-cols-1 lg:grid-cols-2">
+        <div class="p-12 lg:p-20 flex flex-col justify-center gap-8">
+          <div class="uppercase tracking-[0.3em] text-xs font-bold text-clay">Visit Us</div>
+          <h3 class="text-4xl serif-text leading-tight">Visit Our Sanctuary <br />Boutique</h3>
+          <p class="text-lg font-light text-gray-600 dark:text-gray-400">
+            Experience the weight and weave of our collections in person. Our flagship boutique offers a sensory journey
+            into better sleep.
+          </p>
+          <div class="flex flex-col gap-4 text-sm">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-clay">location_on</span>
+              <span>124 Artisan Alley, Port Elizabeth, South Africa</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-clay">schedule</span>
+              <span>Mon — Sat: 10:00 - 18:00</span>
+            </div>
+          </div>
+          <button
+            class="mt-4 self-start bg-[#112116] text-white dark:bg-primary dark:text-[#112116] px-10 py-4 rounded-lg font-bold uppercase tracking-widest text-xs hover:opacity-90 transition-all">
+            View Map & Details
+          </button>
+        </div>
+        <div class="h-80 lg:h-auto relative overflow-hidden group">
+          <img alt="Our Boutique"
+            class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOCtrjFeOy-bKPHzIcJG8whj_21JosgIrlDrSwDaB8_EIr6rANpQMtQdnVZJVTPSB6x3DBCIl2rXasi2kZqiMzZnab3dYJSmO8drtKHesQu02uqAFsn_9MbZdPbL0txHSGDGg57IqtUTUGF8fBsHyG79MSJRiK-dkHEgDKUndqtmgwPlUxmDvn44xMphcMpi3LCmMziHMLpKjI8iE4s85ElDS5Jzpfe91E4VbDld6zxuvTbrLAO5qXOYrKp8e6AylK8QfJo1J8THc" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-20 px-6 lg:px-20 border-t border-clay/10 text-center">
+      <div class="max-w-2xl mx-auto space-y-8">
+        <h3 class="text-3xl serif-text italic font-medium">Join The Loom List</h3>
+        <p class="text-gray-500 font-light">Be the first to hear about new collections, seasonal sales, and sustainable
+          sleep insights.</p>
+        <form class="flex flex-col sm:flex-row gap-4">
+          <input
+            class="flex-1 bg-white dark:bg-background-dark border border-clay/20 rounded-lg px-6 py-4 focus:ring-primary focus:border-primary transition-all outline-none"
+            placeholder="Your email address" type="email" required />
+          <button
+            class="bg-primary text-[#112116] px-10 py-4 rounded-lg font-bold uppercase tracking-widest text-xs hover:shadow-lg transition-all">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-oatmeal dark:bg-background-dark/80 py-16 px-6 lg:px-20 border-t border-clay/10">
+    <div class="max-w-[1200px] mx-auto grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-12">
+      <div class="col-span-2">
+        <div class="flex items-center gap-2 mb-6">
+          <span class="material-symbols-outlined text-2xl text-primary">filter_drama</span>
+          <h2 class="text-lg font-bold tracking-tight serif-text">Cloud-Loom</h2>
+        </div>
+        <p class="text-sm text-gray-500 dark:text-gray-400 font-light leading-relaxed max-w-xs">
+          Crafting digital sanctuaries for your physical rest. Sustainably sourced, ethically made, and designed for a
+          lifetime of comfort.
+        </p>
+      </div>
+      <div>
+        <h5 class="font-bold text-xs uppercase tracking-widest mb-6 text-clay">Shop</h5>
+        <ul class="space-y-4 text-sm text-gray-500 dark:text-gray-400">
+          <li><a class="hover:text-primary transition-colors" href="shop.html">Best Sellers</a></li>
+          <li><a class="hover:text-primary transition-colors" href="product.html">Bed Linen</a></li>
+          <li><a class="hover:text-primary transition-colors" href="bundle.html">Bundles</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-bold text-xs uppercase tracking-widest mb-6 text-clay">Explore</h5>
+        <ul class="space-y-4 text-sm text-gray-500 dark:text-gray-400">
+          <li><a class="hover:text-primary transition-colors" href="materials.html">Our Materials</a></li>
+          <li><a class="hover:text-primary transition-colors" href="journal.html">Journal</a></li>
+          <li><a class="hover:text-primary transition-colors" href="about.html">Our Story</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-bold text-xs uppercase tracking-widest mb-6 text-clay">Support</h5>
+        <ul class="space-y-4 text-sm text-gray-500 dark:text-gray-400">
+          <li><a class="hover:text-primary transition-colors" href="shipping.html">Shipping</a></li>
+          <li><a class="hover:text-primary transition-colors" href="returns.html">Returns</a></li>
+          <li><a class="hover:text-primary transition-colors" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div
+      class="max-w-[1200px] mx-auto mt-16 pt-8 border-t border-clay/10 flex flex-col md:flex-row items-center justify-between gap-6 text-[10px] uppercase tracking-widest text-gray-400 font-bold">
+      <div class="flex gap-8">
+        <span>© 2024 Cloud-Loom Bedding Co. South Africa</span>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+      <div class="flex items-center gap-2 mt-4 md:mt-0 opacity-80 hover:opacity-100 transition-opacity">
+        <span class="text-[10px] uppercase tracking-widest font-bold text-gray-400">Developed by Oratile Tladi at
+          Sunface Studios</span>
+        <img src="assets/branding/logo.png" alt="Sunface Studios" class="h-6 w-auto grayscale brightness-150">
+      </div>
+      <div class="flex gap-6">
+        <a class="hover:text-primary transition-colors" href="#">Instagram</a>
+        <a class="hover:text-primary transition-colors" href="#">Pinterest</a>
+        <a class="hover:text-primary transition-colors" href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

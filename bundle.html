@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Bundle Builder | Cloud-Loom Bedding Co.</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Manrope:wght@200..800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#30e86e",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#112116",
+                        "clay": "#a69080",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-[#111813] dark:text-white transition-colors duration-300 antialiased">
+    <header
+        class="fixed top-0 left-0 right-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-clay/10">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-20 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2">
+                <div class="text-primary">
+                    <span class="material-symbols-outlined text-3xl">filter_drama</span>
+                </div>
+                <h1 class="text-xl font-bold tracking-tight serif-text">Cloud-Loom</h1>
+            </a>
+            <nav class="hidden md:flex items-center gap-12">
+                <a class="text-sm font-medium hover:text-primary transition-colors uppercase tracking-widest"
+                    href="shop.html">Shop</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors uppercase tracking-widest"
+                    href="materials.html">Our Materials</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors uppercase tracking-widest"
+                    href="journal.html">Journal</a>
+                <a class="text-sm font-bold text-primary transition-colors uppercase tracking-widest border-b-2 border-primary"
+                    href="bundle.html">Bundle Builder</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <button id="theme-toggle" class="p-2 hover:bg-clay/10 rounded-full transition-colors">
+                    <span class="material-symbols-outlined dark:hidden">dark_mode</span>
+                </button>
+                <div class="relative">
+                    <button class="p-2 hover:bg-clay/10 rounded-full transition-colors">
+                        <span class="material-symbols-outlined">shopping_bag</span>
+                    </button>
+                    <span class="absolute top-1 right-1 w-2 h-2 bg-primary rounded-full"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24 px-6 lg:px-20 max-w-[1440px] mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+            <!-- Builder Interface -->
+            <div class="lg:col-span-8 space-y-12">
+                <div class="space-y-4">
+                    <h2 class="text-primary text-xs font-bold uppercase tracking-[0.3em]">Step 01</h2>
+                    <h3 class="text-4xl serif-text">Choose Your Material</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <button
+                            class="p-6 rounded-3xl border-2 border-primary bg-primary/5 text-left space-y-4 transition-all hover:scale-[1.02]">
+                            <span class="material-symbols-outlined text-3xl text-primary">eco</span>
+                            <div class="font-bold uppercase tracking-widest text-xs">French Linen</div>
+                            <p class="text-xs font-light text-gray-500">Natural, breathable, artisanal.</p>
+                        </button>
+                        <button
+                            class="p-6 rounded-3xl border border-clay/20 text-left space-y-4 transition-all hover:border-primary hover:scale-[1.02]">
+                            <span
+                                class="material-symbols-outlined text-3xl text-gray-400 group-hover:text-primary">water_drop</span>
+                            <div class="font-bold uppercase tracking-widest text-xs">Organic Cotton</div>
+                            <p class="text-xs font-light text-gray-500">Buttery soft, timeless purity.</p>
+                        </button>
+                        <button
+                            class="p-6 rounded-3xl border border-clay/20 text-left space-y-4 transition-all hover:border-primary hover:scale-[1.02]">
+                            <span
+                                class="material-symbols-outlined text-3xl text-gray-400 group-hover:text-primary">auto_awesome</span>
+                            <div class="font-bold uppercase tracking-widest text-xs">Eucalyptus Silk</div>
+                            <p class="text-xs font-light text-gray-500">CoolingInnovation, silky smooth.</p>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <h2 class="text-primary text-xs font-bold uppercase tracking-[0.3em]">Step 02</h2>
+                    <h3 class="text-4xl serif-text">Select Bundle Items</h3>
+                    <div class="space-y-4">
+                        <!-- Bundle Item Row -->
+                        <div
+                            class="flex items-center gap-6 p-6 bg-white dark:bg-white/5 rounded-3xl border border-clay/10 shadow-sm">
+                            <div class="size-20 rounded-2xl bg-oatmeal overflow-hidden">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE-O-I_F0aZpE_73g6op58mfk64xXsMuC4Ao2evTxz1_WdJQ81U9TJ49gA4CumLZBt82GrlIFXRYZMYjoBydmROTliHlODDUmwJan_s6gdBkg0i2LNzdMw-IOPierZc57i-A8rvf7MfvdTKSbyjKPC8yGenLNxfdne1esq4NfyB-bbyxuIThogewoM-3IAgCty-OhqORmyMPG8CeQV23Kyx94L2iF4sfL1IjnSLXsmXDYs-HiGcBo5OWzymtV9MyjCdjOqOkX_1fY"
+                                    class="w-full h-full object-cover" />
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="font-bold text-sm">Pillowcase Set (Pair)</h4>
+                                <p class="text-xs text-clay">R950.00</p>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <button
+                                    class="size-8 rounded-full border border-clay/20 flex items-center justify-center hover:bg-clay/10">-</button>
+                                <span class="font-bold">1</span>
+                                <button
+                                    class="size-8 rounded-full border border-primary bg-primary/10 flex items-center justify-center hover:bg-primary/20">+</button>
+                            </div>
+                        </div>
+                        <!-- ... more items ... -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Summary Sidebar -->
+            <div class="lg:col-span-4 lg:sticky lg:top-32 h-fit space-y-8">
+                <div class="p-8 bg-background-dark text-white rounded-[2rem] shadow-2xl relative overflow-hidden group">
+                    <div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent"></div>
+                    <h3 class="text-2xl serif-text mb-8 relative">Bundle Summary</h3>
+                    <div class="space-y-4 mb-8 relative">
+                        <div class="flex justify-between text-sm font-light text-white/70">
+                            <span>Material</span>
+                            <span class="font-bold text-white">French Linen</span>
+                        </div>
+                        <div class="flex justify-between text-sm font-light text-white/70">
+                            <span>Items (3)</span>
+                            <span class="font-bold text-white">R6,400.00</span>
+                        </div>
+                        <div class="flex justify-between text-sm font-light text-white/70">
+                            <span>Bundle Discount (15%)</span>
+                            <span class="font-bold text-primary">-R960.00</span>
+                        </div>
+                    </div>
+                    <div class="border-t border-white/10 pt-6 mb-8 relative">
+                        <div class="flex justify-between items-end">
+                            <span class="text-xs uppercase tracking-widest font-bold text-clay">Total Estimate</span>
+                            <span class="text-3xl font-bold text-primary">R5,440.00</span>
+                        </div>
+                    </div>
+                    <button
+                        class="w-full bg-primary text-[#112116] font-bold py-5 rounded-2xl relative hover:scale-[1.02] transition-transform shadow-lg shadow-primary/20">
+                        Add Bundle to Cart
+                    </button>
+                </div>
+                <div class="p-6 bg-primary/5 rounded-3xl border border-primary/20 space-y-3">
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary">info</span>
+                        <p class="text-xs font-bold uppercase tracking-widest">Why Bundle?</p>
+                    </div>
+                    <p class="text-xs font-light text-gray-500 leading-relaxed">
+                        Bundling your bedding essentials saves you up to 15% compared to individual purchases. Mix and
+                        match colors to create your perfect sanctuary.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-oatmeal dark:bg-background-dark/80 py-16 px-6 lg:px-20 border-t border-clay/10">
+        <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 text-center md:text-left">
+            <div class="col-span-1 md:col-span-2 space-y-6">
+                <div class="flex items-center justify-center md:justify-start gap-2">
+                    <span class="material-symbols-outlined text-2xl text-primary">filter_drama</span>
+                    <h2 class="text-xl font-bold tracking-tight serif-text">Cloud-Loom</h2>
+                </div>
+                <p class="text-sm text-gray-500 max-w-sm mx-auto md:mx-0">Consciously crafted luxury bedding for a
+                    better night's sleep and a healthier South Africa.</p>
+            </div>
+            <div>
+                <h5 class="font-bold text-xs uppercase tracking-widest mb-6 text-clay">Explore</h5>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li><a class="hover:text-primary transition-colors" href="index.html">Home</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="materials.html">Materials</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="bundle.html">Bundles</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold text-xs uppercase tracking-widest mb-6 text-clay">Legals</h5>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li><a class="hover:text-primary transition-colors" href="#">Privacy</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Terms</a></li>
+                </ul>
+            </div>
+            <div
+                class="col-span-1 md:col-span-4 border-t border-clay/10 mt-8 pt-8 flex flex-col md:flex-row items-center justify-between gap-6">
+                <p class="text-[10px] uppercase tracking-widest font-bold text-gray-400">© 2024 Cloud-Loom Bedding Co.
+                    South Africa</p>
+                <div class="flex items-center gap-2 opacity-80 hover:opacity-100 transition-opacity">
+                    <span class="text-[10px] uppercase tracking-widest font-bold text-gray-400">Developed by Oratile
+                        Tladi at Sunface Studios</span>
+                    <img src="assets/branding/logo.png" alt="Sunface Studios"
+                        class="h-6 w-auto grayscale brightness-150">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/bundle-builder.js"></script>
+</body>
+
+</html>
